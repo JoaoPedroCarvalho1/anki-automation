@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-background: #0e0e10;
+  --color-surface-card: #131316;
+  --color-surface-input: #1e1f24;
+  --color-brand-primary: #a8c7fa;
+  --color-brand-gradient-start: #a8c7fa;
+  --color-brand-gradient-end: #d3e3fd;
+  --color-text-primary: #e3e3e3;
+  --color-text-secondary: #8e9196;
+  --color-border-subtle: #282a2f;
+  --color-status-error-bg: #2b1515;
+  --color-status-error-border: #5c2b2b;
+  --color-status-error-text: #f28b82;
+  --color-status-success-bg: #14291b;
+  --color-status-success-border: #2b5c3b;
+  --color-status-success-text: #81c995;
+
+  --radius-pill: 9999px;
+  --radius-xl: 16px;
+
+  --shadow-glow-primary: 0 0 20px 0 rgb(168 199 250 / 0.15);
+  --shadow-glow-focus: 0 0 15px 0 rgb(168 199 250 / 0.1);
+
+  --animate-slide-up: slide-up 0.3s ease-out;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-surface-background text-text-primary antialiased;
+    font-family: var(--font-geist-sans), system-ui, sans-serif;
+  }
+
+  ::placeholder {
+    @apply text-text-secondary;
+  }
+
+  select option {
+    @apply bg-surface-input text-text-primary;
+  }
+}
+
+@utility bg-brand-gradient {
+  background-image: linear-gradient(
+    90deg,
+    var(--color-brand-gradient-start) 0%,
+    var(--color-brand-gradient-end) 100%
+  );
+}
