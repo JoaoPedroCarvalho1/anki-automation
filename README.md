@@ -69,3 +69,6 @@ Cenários em estilo **Given-When-Then** em `src/tests/`.
 | `npm run dev` | Servidor de desenvolvimento |
 | `npm run build` | Build de produção |
 | `npm test` | Testes unitários e de integração |
+
+<img width="1897" height="863" alt="image" src="https://github.com/user-attachments/assets/8b7a6882-2176-41cc-acc5-b0885c376edc" />
+
